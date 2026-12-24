@@ -1,0 +1,710 @@
+timestamp,user,user_type,source_ip,country,city,lat,lon,service,event_name,status,mfa_used,data_mb
+2026-12-24 00:02:56,svc-deploy,service,10.0.1.10,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-24 00:03:14,svc-deploy,service,10.0.1.10,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-24 00:03:53,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,0,0.0
+2026-12-24 00:03:59,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-24 00:04:15,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-24 00:04:50,svc-monitoring,service,10.0.2.10,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-24 00:19:53,anna.schmidt,human,100.64.17.173,Singapore,Singapore,1.35,103.82,IAM,ConsoleLogin,Success,1,0.0
+2026-12-24 00:35:35,anna.schmidt,human,100.64.17.173,Singapore,Singapore,1.35,103.82,S3,PutObject,Success,1,5.34
+2026-12-24 00:55:45,anna.schmidt,human,100.64.17.173,Singapore,Singapore,1.35,103.82,Lambda,UpdateFunctionCode,Success,1,0.0
+2026-12-24 00:59:24,anna.schmidt,human,100.64.17.173,Singapore,Singapore,1.35,103.82,S3,GetObject,Success,1,3.06
+2026-12-24 01:15:32,anna.schmidt,human,100.64.17.173,Singapore,Singapore,1.35,103.82,S3,GetObject,Success,1,11.51
+2026-12-24 01:27:21,anna.schmidt,human,100.64.17.173,Singapore,Singapore,1.35,103.82,EC2,StartInstances,Success,1,0.0
+2026-12-24 01:28:21,sanjay.gupta,human,100.64.26.16,India,Bengaluru,12.97,77.59,IAM,ConsoleLogin,Success,1,0.0
+2026-12-24 01:34:54,kiran.das,human,100.64.4.199,India,Bengaluru,12.97,77.59,IAM,ConsoleLogin,Success,1,0.0
+2026-12-24 01:38:11,kiran.das,human,100.64.4.199,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,1,0.0
+2026-12-24 01:47:40,anna.schmidt,human,100.64.17.173,Singapore,Singapore,1.35,103.82,S3,ListBuckets,Success,1,0.0
+2026-12-24 01:53:33,sanjay.gupta,human,100.64.26.16,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,1,0.0
+2026-12-24 01:54:27,anna.schmidt,human,100.64.17.173,Singapore,Singapore,1.35,103.82,CloudWatch,GetMetricData,Success,1,0.0
+2026-12-24 02:00:39,kiran.das,human,100.64.4.199,India,Bengaluru,12.97,77.59,S3,ListBuckets,Success,1,0.0
+2026-12-24 02:02:31,sanjay.gupta,human,100.64.26.16,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,1,0.0
+2026-12-24 02:15:28,kiran.das,human,100.64.4.199,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,1,0.0
+2026-12-24 02:22:59,kiran.das,human,100.64.4.199,India,Bengaluru,12.97,77.59,EC2,StopInstances,Success,1,0.0
+2026-12-24 02:29:25,sanjay.gupta,human,100.64.26.16,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,1,0.0
+2026-12-24 02:39:14,sanjay.gupta,human,100.64.26.16,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,1,0.0
+2026-12-24 02:48:16,john.miller,human,100.64.10.55,India,Bengaluru,12.97,77.59,IAM,ConsoleLogin,Success,1,0.0
+2026-12-24 02:52:02,asha.rao,human,100.64.0.157,Singapore,Singapore,1.35,103.82,IAM,ConsoleLogin,Success,0,0.0
+2026-12-24 03:01:08,svc-monitoring,service,10.0.2.10,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-24 03:03:45,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-24 03:05:11,svc-deploy,service,10.0.1.10,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-24 03:05:24,svc-deploy,service,10.0.1.10,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-24 03:05:33,svc-deploy,service,10.0.1.10,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-24 03:15:22,asha.rao,human,100.64.0.157,Singapore,Singapore,1.35,103.82,Lambda,UpdateFunctionCode,Success,0,0.0
+2026-12-24 03:20:35,olivia.brown,human,100.64.13.117,Singapore,Singapore,1.35,103.82,IAM,ConsoleLogin,Success,0,0.0
+2026-12-24 03:22:29,john.miller,human,100.64.10.55,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,1,0.0
+2026-12-24 03:26:33,john.miller,human,100.64.10.55,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,1,0.0
+2026-12-24 03:26:59,asha.rao,human,100.64.0.157,Singapore,Singapore,1.35,103.82,Lambda,ListFunctions,Success,0,0.0
+2026-12-24 03:35:15,asha.rao,human,100.64.0.157,Singapore,Singapore,1.35,103.82,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-24 03:40:27,asha.rao,human,100.64.0.157,Singapore,Singapore,1.35,103.82,S3,GetObject,Success,0,0.46
+2026-12-24 03:42:48,mia.taylor,human,100.64.21.128,India,Bengaluru,12.97,77.59,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-24 03:43:15,mia.taylor,human,100.64.21.128,India,Bengaluru,12.97,77.59,IAM,ConsoleLogin,Success,0,0.0
+2026-12-24 03:44:48,olivia.brown,human,100.64.13.117,Singapore,Singapore,1.35,103.82,S3,PutObject,Success,0,1.35
+2026-12-24 03:48:49,mia.taylor,human,100.64.21.128,India,Bengaluru,12.97,77.59,EC2,StartInstances,Success,0,0.0
+2026-12-24 03:49:10,asha.rao,human,100.64.0.157,Singapore,Singapore,1.35,103.82,S3,ListBuckets,Failure,0,0.0
+2026-12-24 03:55:21,arjun.nair,human,100.64.3.3,Singapore,Singapore,1.35,103.82,IAM,ConsoleLogin,Success,0,0.0
+2026-12-24 03:58:34,olivia.brown,human,100.64.13.117,Singapore,Singapore,1.35,103.82,S3,PutObject,Success,0,1.47
+2026-12-24 04:00:50,arjun.nair,human,100.64.3.3,Singapore,Singapore,1.35,103.82,Lambda,UpdateFunctionCode,Success,0,0.0
+2026-12-24 04:02:42,olivia.brown,human,100.64.13.117,Singapore,Singapore,1.35,103.82,S3,GetObject,Success,0,6.59
+2026-12-24 04:04:56,divya.menon,human,100.64.7.127,India,Bengaluru,12.97,77.59,IAM,ConsoleLogin,Success,1,0.0
+2026-12-24 04:12:13,olivia.brown,human,100.64.13.117,Singapore,Singapore,1.35,103.82,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-24 04:12:24,divya.menon,human,100.64.7.127,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,1,0.0
+2026-12-24 04:12:31,asha.rao,human,100.64.0.157,Singapore,Singapore,1.35,103.82,S3,GetObject,Success,0,15.68
+2026-12-24 04:13:10,mia.taylor,human,100.64.21.128,India,Bengaluru,12.97,77.59,S3,ListBuckets,Success,0,0.0
+2026-12-24 04:14:42,tom.evans,human,100.64.28.204,India,Bengaluru,12.97,77.59,IAM,ConsoleLogin,Success,1,0.0
+2026-12-24 04:14:51,divya.menon,human,100.64.7.127,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,1,0.0
+2026-12-24 04:19:05,divya.menon,human,100.64.7.127,India,Bengaluru,12.97,77.59,EC2,StartInstances,Success,1,0.0
+2026-12-24 04:19:07,arjun.nair,human,100.64.3.3,Singapore,Singapore,1.35,103.82,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-24 04:19:27,john.miller,human,100.64.10.55,India,Bengaluru,12.97,77.59,S3,GetObject,Success,1,2.85
+2026-12-24 04:24:11,olivia.brown,human,100.64.13.117,Singapore,Singapore,1.35,103.82,EC2,DescribeInstances,Success,0,0.0
+2026-12-24 04:24:40,mia.taylor,human,100.64.21.128,India,Bengaluru,12.97,77.59,S3,GetObject,Success,0,0.45
+2026-12-24 04:28:04,mia.taylor,human,100.64.21.128,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,0,0.0
+2026-12-24 04:31:32,tom.evans,human,100.64.28.204,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,1,0.0
+2026-12-24 04:32:34,mia.taylor,human,100.64.21.128,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,0,0.0
+2026-12-24 04:37:09,arjun.nair,human,100.64.3.3,Singapore,Singapore,1.35,103.82,EC2,StartInstances,Success,0,0.0
+2026-12-24 04:45:43,mia.taylor,human,100.64.21.128,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-24 04:51:03,divya.menon,human,100.64.7.127,India,Bengaluru,12.97,77.59,S3,PutObject,Success,1,1.32
+2026-12-24 04:52:04,john.miller,human,100.64.10.55,India,Bengaluru,12.97,77.59,S3,GetObject,Failure,1,9.7
+2026-12-24 04:58:03,mia.taylor,human,100.64.21.128,India,Bengaluru,12.97,77.59,Lambda,UpdateFunctionCode,Success,0,0.0
+2026-12-24 04:59:10,divya.menon,human,100.64.7.127,India,Bengaluru,12.97,77.59,S3,PutObject,Success,1,3.34
+2026-12-24 04:59:40,asha.rao,human,100.64.0.157,Singapore,Singapore,1.35,103.82,S3,PutObject,Success,0,15.75
+2026-12-24 05:05:53,mia.taylor,human,100.64.21.128,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-24 05:08:19,john.miller,human,100.64.10.55,India,Bengaluru,12.97,77.59,EC2,StartInstances,Success,1,0.0
+2026-12-24 05:10:28,sophie.martin,human,100.64.15.125,India,Bengaluru,12.97,77.59,IAM,ConsoleLogin,Success,1,0.0
+2026-12-24 05:10:52,olivia.brown,human,100.64.13.117,Singapore,Singapore,1.35,103.82,Lambda,UpdateFunctionCode,Success,0,0.0
+2026-12-24 05:19:33,liam.walker,human,100.64.12.10,India,Bengaluru,12.97,77.59,IAM,ConsoleLogin,Failure,1,0.0
+2026-12-24 05:19:52,liam.walker,human,100.64.12.10,India,Bengaluru,12.97,77.59,IAM,ConsoleLogin,Failure,1,0.0
+2026-12-24 05:20:20,liam.walker,human,100.64.12.10,India,Bengaluru,12.97,77.59,IAM,ConsoleLogin,Failure,1,0.0
+2026-12-24 05:20:33,liam.walker,human,100.64.12.10,India,Bengaluru,12.97,77.59,IAM,ConsoleLogin,Failure,1,0.0
+2026-12-24 05:21:24,liam.walker,human,100.64.12.10,India,Bengaluru,12.97,77.59,IAM,ConsoleLogin,Failure,1,0.0
+2026-12-24 05:21:57,liam.walker,human,100.64.12.10,India,Bengaluru,12.97,77.59,IAM,ConsoleLogin,Failure,1,0.0
+2026-12-24 05:22:55,liam.walker,human,100.64.12.10,India,Bengaluru,12.97,77.59,IAM,ConsoleLogin,Success,1,0.0
+2026-12-24 05:28:03,mia.taylor,human,100.64.21.128,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,0,0.0
+2026-12-24 05:31:49,arjun.nair,human,100.64.3.3,Singapore,Singapore,1.35,103.82,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-24 05:32:00,olivia.brown,human,100.64.13.117,Singapore,Singapore,1.35,103.82,EC2,StopInstances,Success,0,0.0
+2026-12-24 05:32:09,john.miller,human,100.64.10.55,India,Bengaluru,12.97,77.59,S3,ListBuckets,Success,1,0.0
+2026-12-24 05:33:35,asha.rao,human,100.64.0.157,Singapore,Singapore,1.35,103.82,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-24 05:35:52,olivia.brown,human,100.64.13.117,Singapore,Singapore,1.35,103.82,EC2,DescribeInstances,Success,0,0.0
+2026-12-24 05:37:29,asha.rao,human,100.64.0.157,Singapore,Singapore,1.35,103.82,EC2,DescribeInstances,Success,0,0.0
+2026-12-24 05:37:54,mia.taylor,human,100.64.21.128,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,0,0.0
+2026-12-24 05:39:06,arjun.nair,human,100.64.3.3,Singapore,Singapore,1.35,103.82,Lambda,UpdateFunctionCode,Success,0,0.0
+2026-12-24 05:41:49,liam.walker,human,100.64.12.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,1,37.16
+2026-12-24 05:42:55,liam.walker,human,100.64.12.10,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,1,0.0
+2026-12-24 05:43:28,asha.rao,human,100.64.0.157,Singapore,Singapore,1.35,103.82,EC2,DescribeInstances,Success,0,0.0
+2026-12-24 05:43:50,arjun.nair,human,100.64.3.3,Singapore,Singapore,1.35,103.82,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-24 05:46:38,john.miller,human,100.64.10.55,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,1,0.0
+2026-12-24 05:54:12,liam.walker,human,100.64.12.10,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,1,0.0
+2026-12-24 06:00:32,arjun.nair,human,100.64.3.3,Singapore,Singapore,1.35,103.82,EC2,StartInstances,Success,0,0.0
+2026-12-24 06:01:23,svc-monitoring,service,10.0.2.10,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-24 06:04:25,tom.evans,human,100.64.28.204,India,Bengaluru,12.97,77.59,EC2,StopInstances,Success,1,0.0
+2026-12-24 06:04:45,svc-deploy,service,10.0.1.10,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-24 06:05:05,svc-deploy,service,10.0.1.10,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-24 06:05:06,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Failure,0,0.0
+2026-12-24 06:05:20,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-24 06:05:38,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-24 06:07:58,liam.walker,human,100.64.12.10,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,1,0.0
+2026-12-24 06:08:15,sophie.martin,human,100.64.15.125,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,1,0.0
+2026-12-24 06:19:11,john.miller,human,100.64.10.55,India,Bengaluru,12.97,77.59,EC2,StopInstances,Success,1,0.0
+2026-12-24 06:21:14,liam.walker,human,100.64.12.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,1,2.8
+2026-12-24 06:27:12,liam.walker,human,100.64.12.10,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,1,0.0
+2026-12-24 06:36:51,tom.evans,human,100.64.28.204,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,1,0.0
+2026-12-24 06:44:01,tom.evans,human,100.64.28.204,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,1,0.0
+2026-12-24 06:44:17,olivia.brown,human,100.64.13.117,Singapore,Singapore,1.35,103.82,S3,PutObject,Success,0,0.25
+2026-12-24 06:45:06,arjun.nair,human,100.64.3.3,Singapore,Singapore,1.35,103.82,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-24 06:50:55,meera.iyer,human,100.64.5.77,Germany,Berlin,52.52,13.4,IAM,ConsoleLogin,Success,1,0.0
+2026-12-24 06:51:59,liam.walker,human,100.64.12.10,India,Bengaluru,12.97,77.59,Lambda,UpdateFunctionCode,Success,1,0.0
+2026-12-24 06:54:41,olivia.brown,human,100.64.13.117,Singapore,Singapore,1.35,103.82,S3,GetObject,Success,0,0.41
+2026-12-24 06:57:14,mia.taylor,human,100.64.21.128,India,Bengaluru,12.97,77.59,S3,GetObject,Success,0,11.78
+2026-12-24 07:02:07,tom.evans,human,100.64.28.204,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,1,0.0
+2026-12-24 07:03:16,sophie.martin,human,100.64.15.125,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,1,0.0
+2026-12-24 07:04:10,liam.walker,human,100.64.12.10,India,Bengaluru,12.97,77.59,EC2,StopInstances,Success,1,0.0
+2026-12-24 07:04:50,sophie.martin,human,100.64.15.125,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,1,0.0
+2026-12-24 07:05:19,arjun.nair,human,100.64.3.3,Singapore,Singapore,1.35,103.82,Lambda,ListFunctions,Success,0,0.0
+2026-12-24 07:06:26,olivia.brown,human,100.64.13.117,Singapore,Singapore,1.35,103.82,RDS,DescribeDBInstances,Failure,0,0.0
+2026-12-24 07:07:30,meera.iyer,human,100.64.5.77,Germany,Berlin,52.52,13.4,Lambda,UpdateFunctionCode,Success,1,0.0
+2026-12-24 07:10:27,meera.iyer,human,100.64.5.77,Germany,Berlin,52.52,13.4,S3,GetObject,Success,1,0.79
+2026-12-24 07:12:30,meera.iyer,human,100.64.5.77,Germany,Berlin,52.52,13.4,CloudWatch,GetMetricData,Success,1,0.0
+2026-12-24 07:20:35,liam.walker,human,100.64.12.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,1,15.34
+2026-12-24 07:26:59,sophie.martin,human,100.64.15.125,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,1,0.0
+2026-12-24 07:29:30,emma.clark,human,100.64.11.153,Germany,Berlin,52.52,13.4,IAM,ConsoleLogin,Success,1,0.0
+2026-12-24 07:30:45,liam.walker,human,100.64.12.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,1,7.63
+2026-12-24 07:31:41,liam.walker,human,100.64.12.10,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,1,0.0
+2026-12-24 07:36:34,emma.clark,human,100.64.11.153,Germany,Berlin,52.52,13.4,Lambda,ListFunctions,Success,1,0.0
+2026-12-24 07:36:37,meera.iyer,human,100.64.5.77,Germany,Berlin,52.52,13.4,S3,GetObject,Success,1,2.37
+2026-12-24 07:39:50,tom.evans,human,100.64.28.204,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,1,0.0
+2026-12-24 07:40:04,tom.evans,human,100.64.28.204,India,Bengaluru,12.97,77.59,Lambda,UpdateFunctionCode,Success,1,0.0
+2026-12-24 07:41:42,john.miller,human,100.64.10.55,India,Bengaluru,12.97,77.59,S3,PutObject,Success,1,11.13
+2026-12-24 07:48:53,john.miller,human,100.64.10.55,India,Bengaluru,12.97,77.59,S3,GetObject,Success,1,2.35
+2026-12-24 07:51:52,meera.iyer,human,100.64.5.77,Germany,Berlin,52.52,13.4,S3,PutObject,Success,1,1.51
+2026-12-24 07:53:30,meera.iyer,human,100.64.5.77,Germany,Berlin,52.52,13.4,RDS,DescribeDBInstances,Success,1,0.0
+2026-12-24 08:20:15,oscar.hughes,human,100.64.24.127,United Kingdom,London,51.51,-0.13,IAM,ConsoleLogin,Success,0,0.0
+2026-12-24 08:24:15,vikram.shah,human,100.64.6.65,United Kingdom,London,51.51,-0.13,IAM,ConsoleLogin,Failure,1,0.0
+2026-12-24 08:24:32,vikram.shah,human,100.64.6.65,United Kingdom,London,51.51,-0.13,IAM,ConsoleLogin,Failure,1,0.0
+2026-12-24 08:25:22,vikram.shah,human,100.64.6.65,United Kingdom,London,51.51,-0.13,IAM,ConsoleLogin,Failure,1,0.0
+2026-12-24 08:25:45,vikram.shah,human,100.64.6.65,United Kingdom,London,51.51,-0.13,IAM,ConsoleLogin,Success,1,0.0
+2026-12-24 08:33:03,oscar.hughes,human,100.64.24.127,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,0.18
+2026-12-24 08:36:51,noah.davis,human,100.64.14.158,Germany,Berlin,52.52,13.4,IAM,ConsoleLogin,Success,1,0.0
+2026-12-24 08:45:30,emma.clark,human,100.64.11.153,Germany,Berlin,52.52,13.4,EC2,DescribeInstances,Success,1,0.0
+2026-12-24 08:48:41,sophie.martin,human,100.64.15.125,India,Bengaluru,12.97,77.59,EC2,StopInstances,Success,1,0.0
+2026-12-24 08:50:47,vikram.shah,human,100.64.6.65,United Kingdom,London,51.51,-0.13,S3,ListBuckets,Success,1,0.0
+2026-12-24 08:59:05,emma.clark,human,100.64.11.153,Germany,Berlin,52.52,13.4,CloudWatch,GetMetricData,Success,1,0.0
+2026-12-24 09:01:20,svc-deploy,service,10.0.1.10,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-24 09:01:25,svc-deploy,service,10.0.1.10,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-24 09:02:41,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-24 09:02:46,svc-monitoring,service,10.0.2.10,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-24 09:03:00,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-24 09:03:05,svc-monitoring,service,10.0.2.10,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-24 09:03:21,svc-monitoring,service,10.0.2.10,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,0,0.0
+2026-12-24 09:03:27,noah.davis,human,100.64.14.158,Germany,Berlin,52.52,13.4,CloudWatch,GetMetricData,Success,1,0.0
+2026-12-24 09:03:29,wei.tan,human,100.64.18.93,United Kingdom,London,51.51,-0.13,IAM,ConsoleLogin,Success,1,0.0
+2026-12-24 09:07:28,oscar.hughes,human,100.64.24.127,United Kingdom,London,51.51,-0.13,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-24 09:12:20,noah.davis,human,100.64.14.158,Germany,Berlin,52.52,13.4,Lambda,UpdateFunctionCode,Success,1,0.0
+2026-12-24 09:15:20,wei.tan,human,100.64.18.93,United Kingdom,London,51.51,-0.13,CloudWatch,GetMetricData,Success,1,0.0
+2026-12-24 09:17:22,vikram.shah,human,100.64.6.65,United Kingdom,London,51.51,-0.13,CloudWatch,GetMetricData,Success,1,0.0
+2026-12-24 09:19:10,sophie.martin,human,100.64.15.125,India,Bengaluru,12.97,77.59,EC2,StartInstances,Success,1,0.0
+2026-12-24 09:19:15,vikram.shah,human,100.64.6.65,United Kingdom,London,51.51,-0.13,EC2,DescribeInstances,Success,1,0.0
+2026-12-24 09:19:50,emma.clark,human,100.64.11.153,Germany,Berlin,52.52,13.4,RDS,DescribeDBInstances,Success,1,0.0
+2026-12-24 09:33:42,noah.davis,human,100.64.14.158,Germany,Berlin,52.52,13.4,EC2,StartInstances,Success,1,0.0
+2026-12-24 09:38:07,oscar.hughes,human,100.64.24.127,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,48.61
+2026-12-24 09:40:02,oscar.hughes,human,100.64.24.127,United Kingdom,London,51.51,-0.13,Lambda,ListFunctions,Success,0,0.0
+2026-12-24 09:46:47,noah.davis,human,100.64.14.158,Germany,Berlin,52.52,13.4,S3,PutObject,Success,1,3.27
+2026-12-24 09:47:07,emma.clark,human,100.64.11.153,Germany,Berlin,52.52,13.4,S3,PutObject,Success,1,0.64
+2026-12-24 09:50:23,sophie.martin,human,100.64.15.125,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,1,0.0
+2026-12-24 09:52:43,noah.davis,human,100.64.14.158,Germany,Berlin,52.52,13.4,RDS,DescribeDBInstances,Success,1,0.0
+2026-12-24 09:53:00,emma.clark,human,100.64.11.153,Germany,Berlin,52.52,13.4,S3,PutObject,Success,1,1.16
+2026-12-24 09:59:41,sophie.martin,human,100.64.15.125,India,Bengaluru,12.97,77.59,S3,GetObject,Success,1,0.66
+2026-12-24 10:01:15,oscar.hughes,human,100.64.24.127,United Kingdom,London,51.51,-0.13,EC2,StartInstances,Success,0,0.0
+2026-12-24 10:05:05,emma.clark,human,100.64.11.153,Germany,Berlin,52.52,13.4,RDS,DescribeDBInstances,Success,1,0.0
+2026-12-24 10:14:32,sophie.martin,human,100.64.15.125,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,1,0.0
+2026-12-24 10:15:32,wei.tan,human,100.64.18.93,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,1,1.08
+2026-12-24 10:21:36,noah.davis,human,100.64.14.158,Germany,Berlin,52.52,13.4,EC2,DescribeInstances,Success,1,0.0
+2026-12-24 10:22:39,wei.tan,human,100.64.18.93,United Kingdom,London,51.51,-0.13,EC2,DescribeInstances,Success,1,0.0
+2026-12-24 10:25:18,sneha.pillai,human,100.64.9.156,United Kingdom,London,51.51,-0.13,IAM,ConsoleLogin,Success,0,0.0
+2026-12-24 10:27:27,wei.tan,human,100.64.18.93,United Kingdom,London,51.51,-0.13,RDS,DescribeDBInstances,Success,1,0.0
+2026-12-24 10:30:05,oscar.hughes,human,100.64.24.127,United Kingdom,London,51.51,-0.13,EC2,StopInstances,Success,0,0.0
+2026-12-24 10:34:27,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,180.94
+2026-12-24 10:34:33,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,83.72
+2026-12-24 10:34:41,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,648.95
+2026-12-24 10:35:23,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,686.86
+2026-12-24 10:35:41,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,683.84
+2026-12-24 10:36:22,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,267.11
+2026-12-24 10:36:50,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,465.68
+2026-12-24 10:37:01,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,552.76
+2026-12-24 10:37:29,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,265.47
+2026-12-24 10:38:03,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,349.29
+2026-12-24 10:38:12,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,329.1
+2026-12-24 10:38:20,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,322.18
+2026-12-24 10:38:33,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,106.22
+2026-12-24 10:38:42,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,125.41
+2026-12-24 10:39:17,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,617.54
+2026-12-24 10:39:30,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,325.05
+2026-12-24 10:40:01,oscar.hughes,human,100.64.24.127,United Kingdom,London,51.51,-0.13,Lambda,UpdateFunctionCode,Success,0,0.0
+2026-12-24 10:40:11,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,276.94
+2026-12-24 10:40:40,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,521.19
+2026-12-24 10:41:09,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,692.78
+2026-12-24 10:41:14,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,128.83
+2026-12-24 10:41:59,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,422.04
+2026-12-24 10:42:17,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,662.69
+2026-12-24 10:42:58,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,624.93
+2026-12-24 10:43:03,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,320.98
+2026-12-24 10:43:41,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,330.07
+2026-12-24 10:44:13,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,586.51
+2026-12-24 10:44:44,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,239.77
+2026-12-24 10:45:12,sophie.martin,human,100.64.15.125,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,1,0.0
+2026-12-24 10:45:17,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,663.2
+2026-12-24 10:45:38,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,257.93
+2026-12-24 10:46:08,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,215.71
+2026-12-24 10:46:25,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,298.78
+2026-12-24 10:47:03,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,536.92
+2026-12-24 10:47:42,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,62.19
+2026-12-24 10:47:53,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,644.45
+2026-12-24 10:48:21,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,665.75
+2026-12-24 10:48:40,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,189.88
+2026-12-24 10:49:10,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,192.35
+2026-12-24 10:49:25,sneha.pillai,human,203.0.113.62,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,323.14
+2026-12-24 10:54:56,sophie.martin,human,100.64.15.125,India,Bengaluru,12.97,77.59,S3,ListBuckets,Success,1,0.0
+2026-12-24 10:58:30,noah.davis,human,100.64.14.158,Germany,Berlin,52.52,13.4,S3,GetObject,Success,1,4.09
+2026-12-24 11:00:22,noah.davis,human,100.64.14.158,Germany,Berlin,52.52,13.4,EC2,DescribeInstances,Success,1,0.0
+2026-12-24 11:06:45,noah.davis,human,100.64.14.158,Germany,Berlin,52.52,13.4,EC2,DescribeInstances,Success,1,0.0
+2026-12-24 11:11:42,oscar.hughes,human,100.64.24.127,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,2.57
+2026-12-24 11:12:46,noah.davis,human,100.64.14.158,Germany,Berlin,52.52,13.4,S3,ListBuckets,Success,1,0.0
+2026-12-24 11:15:53,sneha.pillai,human,100.64.9.156,United Kingdom,London,51.51,-0.13,EC2,DescribeInstances,Success,0,0.0
+2026-12-24 11:46:26,sneha.pillai,human,100.64.9.156,United Kingdom,London,51.51,-0.13,S3,ListBuckets,Success,0,0.0
+2026-12-24 11:52:50,sneha.pillai,human,100.64.9.156,United Kingdom,London,51.51,-0.13,EC2,StartInstances,Success,0,0.0
+2026-12-24 11:54:36,sneha.pillai,human,100.64.9.156,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,48.31
+2026-12-24 11:57:26,sneha.pillai,human,100.64.9.156,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,219.9
+2026-12-24 11:59:43,sneha.pillai,human,100.64.9.156,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,117.64
+2026-12-24 12:00:24,noah.davis,human,100.64.14.158,Germany,Berlin,52.52,13.4,S3,ListBuckets,Success,1,0.0
+2026-12-24 12:00:31,svc-monitoring,service,10.0.2.10,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,0,0.0
+2026-12-24 12:00:42,svc-monitoring,service,10.0.2.10,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-24 12:00:50,svc-monitoring,service,10.0.2.10,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,0,0.0
+2026-12-24 12:01:20,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-24 12:01:33,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,0,0.0
+2026-12-24 12:01:37,sneha.pillai,human,100.64.9.156,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,41.84
+2026-12-24 12:02:12,sneha.pillai,human,100.64.9.156,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,99.58
+2026-12-24 12:03:13,svc-deploy,service,10.0.1.10,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,0,0.0
+2026-12-24 12:03:37,sneha.pillai,human,100.64.9.156,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,176.07
+2026-12-24 14:07:07,jack.wilson,human,100.64.20.68,United States,New York,40.71,-74.01,IAM,ConsoleLogin,Success,0,0.0
+2026-12-24 14:09:20,ella.green,human,100.64.29.244,United States,New York,40.71,-74.01,IAM,ConsoleLogin,Success,1,0.0
+2026-12-24 14:20:11,ella.green,human,100.64.29.244,United States,New York,40.71,-74.01,CloudWatch,GetMetricData,Success,1,0.0
+2026-12-24 14:33:37,rahul.jain,human,100.64.8.248,United States,New York,40.71,-74.01,IAM,ConsoleLogin,Success,0,0.0
+2026-12-24 14:49:36,rahul.jain,human,100.64.8.248,United States,New York,40.71,-74.01,S3,GetObject,Failure,0,2.95
+2026-12-24 14:52:34,ella.green,human,100.64.29.244,United States,New York,40.71,-74.01,CloudWatch,GetMetricData,Success,1,0.0
+2026-12-24 14:54:16,jack.wilson,human,100.64.20.68,United States,New York,40.71,-74.01,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-24 14:54:49,rahul.jain,human,100.64.8.248,United States,New York,40.71,-74.01,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-24 14:56:18,ella.green,human,100.64.29.244,United States,New York,40.71,-74.01,Lambda,UpdateFunctionCode,Success,1,0.0
+2026-12-24 14:56:31,ella.green,human,100.64.29.244,United States,New York,40.71,-74.01,S3,GetObject,Success,1,5.95
+2026-12-24 15:02:22,jack.wilson,human,100.64.20.68,United States,New York,40.71,-74.01,Lambda,ListFunctions,Success,0,0.0
+2026-12-24 15:03:02,jack.wilson,human,100.64.20.68,United States,New York,40.71,-74.01,EC2,StopInstances,Success,0,0.0
+2026-12-24 15:03:58,svc-monitoring,service,10.0.2.10,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-24 15:04:06,svc-monitoring,service,10.0.2.10,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-24 15:04:12,svc-monitoring,service,10.0.2.10,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-24 15:04:52,svc-deploy,service,10.0.1.10,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,0,0.0
+2026-12-24 15:04:55,svc-deploy,service,10.0.1.10,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-24 15:05:03,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-24 15:05:05,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,0,0.0
+2026-12-24 15:05:21,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-24 15:29:37,ella.green,human,100.64.29.244,United States,New York,40.71,-74.01,Lambda,UpdateFunctionCode,Success,1,0.0
+2026-12-24 15:30:52,rahul.jain,human,100.64.8.248,United States,New York,40.71,-74.01,EC2,DescribeInstances,Success,0,0.0
+2026-12-24 15:32:52,meera.iyer,human,203.0.113.108,Netherlands,Amsterdam,52.37,4.9,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-24 15:33:09,meera.iyer,human,203.0.113.108,Netherlands,Amsterdam,52.37,4.9,IAM,ConsoleLogin,Success,0,0.0
+2026-12-24 15:33:12,mia.taylor,human,203.0.113.108,Netherlands,Amsterdam,52.37,4.9,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-24 15:33:31,mia.taylor,human,203.0.113.108,Netherlands,Amsterdam,52.37,4.9,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-24 15:33:50,divya.menon,human,203.0.113.108,Netherlands,Amsterdam,52.37,4.9,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-24 15:34:10,divya.menon,human,203.0.113.108,Netherlands,Amsterdam,52.37,4.9,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-24 15:34:20,arjun.nair,human,203.0.113.108,Netherlands,Amsterdam,52.37,4.9,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-24 15:34:37,sneha.pillai,human,203.0.113.108,Netherlands,Amsterdam,52.37,4.9,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-24 15:34:57,emma.clark,human,203.0.113.108,Netherlands,Amsterdam,52.37,4.9,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-24 15:35:07,priya.verma,human,203.0.113.108,Netherlands,Amsterdam,52.37,4.9,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-24 15:35:21,rahul.jain,human,203.0.113.108,Netherlands,Amsterdam,52.37,4.9,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-24 15:35:25,jack.wilson,human,100.64.20.68,United States,New York,40.71,-74.01,S3,ListBuckets,Success,0,0.0
+2026-12-24 15:35:35,olivia.brown,human,203.0.113.108,Netherlands,Amsterdam,52.37,4.9,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-24 15:35:40,olivia.brown,human,203.0.113.108,Netherlands,Amsterdam,52.37,4.9,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-24 15:35:58,lucas.weber,human,203.0.113.108,Netherlands,Amsterdam,52.37,4.9,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-24 15:36:06,lucas.weber,human,203.0.113.108,Netherlands,Amsterdam,52.37,4.9,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-24 15:36:25,sanjay.gupta,human,203.0.113.108,Netherlands,Amsterdam,52.37,4.9,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-24 15:36:50,sanjay.gupta,human,203.0.113.108,Netherlands,Amsterdam,52.37,4.9,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-24 15:36:56,kiran.das,human,203.0.113.108,Netherlands,Amsterdam,52.37,4.9,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-24 15:37:13,ella.green,human,203.0.113.108,Netherlands,Amsterdam,52.37,4.9,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-24 15:37:37,neha.singh,human,203.0.113.108,Netherlands,Amsterdam,52.37,4.9,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-24 15:37:44,neha.singh,human,203.0.113.108,Netherlands,Amsterdam,52.37,4.9,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-24 15:37:50,anna.schmidt,human,203.0.113.108,Netherlands,Amsterdam,52.37,4.9,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-24 15:37:56,sophie.martin,human,203.0.113.108,Netherlands,Amsterdam,52.37,4.9,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-24 15:38:12,jack.wilson,human,203.0.113.108,Netherlands,Amsterdam,52.37,4.9,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-24 15:38:35,jack.wilson,human,203.0.113.108,Netherlands,Amsterdam,52.37,4.9,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-24 15:38:36,jack.wilson,human,100.64.20.68,United States,New York,40.71,-74.01,EC2,DescribeInstances,Success,0,0.0
+2026-12-24 15:38:47,noah.davis,human,203.0.113.108,Netherlands,Amsterdam,52.37,4.9,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-24 15:38:52,zara.khan,human,203.0.113.108,Netherlands,Amsterdam,52.37,4.9,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-24 15:39:07,zara.khan,human,203.0.113.108,Netherlands,Amsterdam,52.37,4.9,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-24 15:39:26,liam.walker,human,203.0.113.108,Netherlands,Amsterdam,52.37,4.9,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-24 15:39:41,ethan.moore,human,203.0.113.108,Netherlands,Amsterdam,52.37,4.9,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-24 15:45:04,rahul.jain,human,100.64.8.248,United States,New York,40.71,-74.01,S3,ListBuckets,Success,0,0.0
+2026-12-24 15:53:42,ella.green,human,100.64.29.244,United States,New York,40.71,-74.01,S3,ListBuckets,Success,1,0.0
+2026-12-24 16:10:07,jack.wilson,human,100.64.20.68,United States,New York,40.71,-74.01,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-24 16:33:36,ella.green,human,100.64.29.244,United States,New York,40.71,-74.01,EC2,StopInstances,Success,1,0.0
+2026-12-24 16:44:39,jack.wilson,human,100.64.20.68,United States,New York,40.71,-74.01,Lambda,ListFunctions,Success,0,0.0
+2026-12-24 16:47:31,ella.green,human,100.64.29.244,United States,New York,40.71,-74.01,RDS,DescribeDBInstances,Success,1,0.0
+2026-12-24 16:51:01,jack.wilson,human,100.64.20.68,United States,New York,40.71,-74.01,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-24 16:52:12,jack.wilson,human,100.64.20.68,United States,New York,40.71,-74.01,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-24 16:55:49,rahul.jain,human,100.64.8.248,United States,New York,40.71,-74.01,S3,ListBuckets,Success,0,0.0
+2026-12-24 16:59:02,rahul.jain,human,100.64.8.248,United States,New York,40.71,-74.01,IAM,CreateAccessKey,Success,0,0.0
+2026-12-24 17:00:11,rahul.jain,human,100.64.8.248,United States,New York,40.71,-74.01,IAM,CreateUser,Success,0,0.0
+2026-12-24 17:30:19,ravi.kumar,human,100.64.1.194,United States,New York,40.71,-74.01,IAM,ConsoleLogin,Success,1,0.0
+2026-12-24 17:39:11,ravi.kumar,human,100.64.1.194,United States,New York,40.71,-74.01,Lambda,ListFunctions,Success,1,0.0
+2026-12-24 17:39:27,ravi.kumar,human,100.64.1.194,United States,New York,40.71,-74.01,RDS,DescribeDBInstances,Success,1,0.0
+2026-12-24 17:46:49,ravi.kumar,human,100.64.1.194,United States,New York,40.71,-74.01,S3,ListBuckets,Success,1,0.0
+2026-12-24 17:51:16,ella.green,human,100.64.29.244,United States,New York,40.71,-74.01,S3,GetObject,Success,1,9.25
+2026-12-24 18:00:50,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-24 18:01:02,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,0,0.0
+2026-12-24 18:02:57,svc-deploy,service,10.0.1.10,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-24 18:04:42,svc-monitoring,service,10.0.2.10,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-24 18:56:55,ravi.kumar,human,100.64.1.194,United States,New York,40.71,-74.01,S3,GetObject,Success,1,0.42
+2026-12-24 19:09:53,ravi.kumar,human,100.64.1.194,United States,New York,40.71,-74.01,S3,ListBuckets,Success,1,0.0
+2026-12-24 20:02:55,svc-backup,service,10.0.0.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,0,398.81
+2026-12-24 20:03:11,svc-backup,service,10.0.0.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,0,410.35
+2026-12-24 20:03:29,svc-backup,service,10.0.0.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,0,134.59
+2026-12-24 20:04:07,svc-backup,service,10.0.0.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,0,412.39
+2026-12-24 20:04:47,svc-backup,service,10.0.0.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,0,342.69
+2026-12-24 20:05:02,svc-backup,service,10.0.0.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,0,331.63
+2026-12-24 20:05:38,svc-backup,service,10.0.0.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,0,105.72
+2026-12-24 20:06:26,svc-backup,service,10.0.0.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,0,187.85
+2026-12-24 20:06:59,svc-backup,service,10.0.0.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,0,282.81
+2026-12-24 20:07:43,svc-backup,service,10.0.0.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,0,444.86
+2026-12-24 20:08:32,svc-backup,service,10.0.0.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,0,184.83
+2026-12-24 20:08:54,svc-backup,service,10.0.0.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,0,271.4
+2026-12-24 20:09:22,svc-backup,service,10.0.0.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,0,387.54
+2026-12-24 21:01:15,svc-deploy,service,10.0.1.10,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-24 21:01:20,svc-monitoring,service,10.0.2.10,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-24 21:01:26,svc-deploy,service,10.0.1.10,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,0,0.0
+2026-12-24 21:01:33,svc-deploy,service,10.0.1.10,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-24 21:01:39,svc-monitoring,service,10.0.2.10,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,0,0.0
+2026-12-24 21:01:58,svc-monitoring,service,10.0.2.10,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-24 21:04:34,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-24 21:04:53,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-24 21:47:20,tom.evans,human,198.51.100.28,Netherlands,Amsterdam,52.37,4.9,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-24 21:47:38,tom.evans,human,198.51.100.28,Netherlands,Amsterdam,52.37,4.9,IAM,ConsoleLogin,Success,0,0.0
+2026-12-24 21:48:37,tom.evans,human,198.51.100.28,Netherlands,Amsterdam,52.37,4.9,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-24 21:52:02,tom.evans,human,198.51.100.28,Netherlands,Amsterdam,52.37,4.9,EC2,DescribeInstances,Success,0,0.0
+2026-12-24 21:53:43,tom.evans,human,198.51.100.28,Netherlands,Amsterdam,52.37,4.9,S3,GetObject,Success,0,8.4
+2026-12-24 21:56:20,tom.evans,human,198.51.100.28,Netherlands,Amsterdam,52.37,4.9,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-24 23:14:55,ravi.kumar,human,203.0.113.242,Canada,Toronto,43.65,-79.38,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-24 23:15:32,ravi.kumar,human,203.0.113.242,Canada,Toronto,43.65,-79.38,IAM,ConsoleLogin,Success,0,0.0
+2026-12-24 23:20:11,ravi.kumar,human,203.0.113.242,Canada,Toronto,43.65,-79.38,S3,GetObject,Success,0,2.16
+2026-12-24 23:21:13,ravi.kumar,human,203.0.113.242,Canada,Toronto,43.65,-79.38,EC2,DescribeInstances,Success,0,0.0
+2026-12-24 23:24:46,ravi.kumar,human,203.0.113.242,Canada,Toronto,43.65,-79.38,S3,GetObject,Failure,0,2.48
+2026-12-24 23:25:22,ravi.kumar,human,203.0.113.242,Canada,Toronto,43.65,-79.38,S3,GetObject,Success,0,6.57
+2026-12-24 23:30:30,ravi.kumar,human,203.0.113.242,Canada,Toronto,43.65,-79.38,S3,GetObject,Success,0,16.29
+2026-12-24 23:34:16,ravi.kumar,human,203.0.113.242,Canada,Toronto,43.65,-79.38,EC2,DescribeInstances,Failure,0,0.0
+2026-12-24 23:46:07,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,RDS,DescribeDBInstances,Failure,0,0.0
+2026-12-24 23:46:11,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,KMS,ListKeys,Failure,0,0.0
+2026-12-24 23:46:16,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,KMS,ListKeys,Failure,0,0.0
+2026-12-24 23:46:19,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,KMS,ListKeys,Failure,0,0.0
+2026-12-24 23:46:19,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,IAM,ListRoles,Success,0,0.0
+2026-12-24 23:46:25,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,S3,ListBuckets,Success,0,0.0
+2026-12-24 23:46:31,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,Lambda,ListFunctions,Success,0,0.0
+2026-12-24 23:46:37,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,EC2,DescribeSecurityGroups,Failure,0,0.0
+2026-12-24 23:46:42,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,EC2,DescribeSecurityGroups,Success,0,0.0
+2026-12-24 23:46:49,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,EC2,DescribeInstances,Success,0,0.0
+2026-12-24 23:46:50,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,IAM,ListRoles,Failure,0,0.0
+2026-12-24 23:46:55,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,S3,ListBuckets,Success,0,0.0
+2026-12-24 23:46:58,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,S3,ListBuckets,Failure,0,0.0
+2026-12-24 23:47:04,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,EC2,DescribeInstances,Failure,0,0.0
+2026-12-24 23:47:07,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,SecretsManager,ListSecrets,Success,0,0.0
+2026-12-24 23:47:10,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,EC2,DescribeInstances,Success,0,0.0
+2026-12-24 23:47:16,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,Lambda,ListFunctions,Success,0,0.0
+2026-12-24 23:47:22,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-24 23:47:24,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,IAM,ListRoles,Failure,0,0.0
+2026-12-24 23:47:28,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,IAM,ListRoles,Success,0,0.0
+2026-12-24 23:47:33,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,S3,ListBuckets,Success,0,0.0
+2026-12-24 23:47:35,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,SecretsManager,ListSecrets,Failure,0,0.0
+2026-12-24 23:47:37,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,Lambda,ListFunctions,Success,0,0.0
+2026-12-24 23:47:43,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,EC2,DescribeInstances,Success,0,0.0
+2026-12-24 23:47:50,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,EC2,DescribeInstances,Failure,0,0.0
+2026-12-24 23:47:56,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-24 23:47:59,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,Lambda,ListFunctions,Success,0,0.0
+2026-12-24 23:48:05,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,KMS,ListKeys,Failure,0,0.0
+2026-12-24 23:48:11,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,S3,ListBuckets,Success,0,0.0
+2026-12-24 23:48:13,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,S3,ListBuckets,Success,0,0.0
+2026-12-24 23:48:16,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,SecretsManager,ListSecrets,Failure,0,0.0
+2026-12-24 23:48:20,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,IAM,ListRoles,Success,0,0.0
+2026-12-24 23:48:22,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,S3,ListBuckets,Failure,0,0.0
+2026-12-24 23:48:28,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-24 23:48:33,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,IAM,ListRoles,Success,0,0.0
+2026-12-24 23:48:33,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,S3,ListBuckets,Failure,0,0.0
+2026-12-24 23:48:35,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,SecretsManager,ListSecrets,Failure,0,0.0
+2026-12-24 23:48:39,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,IAM,GetAccountAuthorizationDetails,Success,0,0.0
+2026-12-24 23:48:46,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,Lambda,ListFunctions,Failure,0,0.0
+2026-12-24 23:48:47,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,EC2,DescribeSecurityGroups,Failure,0,0.0
+2026-12-24 23:48:52,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,IAM,GetAccountAuthorizationDetails,Success,0,0.0
+2026-12-24 23:48:56,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,SecretsManager,ListSecrets,Success,0,0.0
+2026-12-24 23:49:01,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,IAM,GetAccountAuthorizationDetails,Failure,0,0.0
+2026-12-24 23:49:05,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,EC2,DescribeSecurityGroups,Success,0,0.0
+2026-12-24 23:49:09,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,IAM,GetAccountAuthorizationDetails,Success,0,0.0
+2026-12-24 23:49:12,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,S3,ListBuckets,Success,0,0.0
+2026-12-24 23:49:13,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,S3,ListBuckets,Failure,0,0.0
+2026-12-24 23:49:16,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,S3,ListBuckets,Success,0,0.0
+2026-12-24 23:49:16,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,IAM,ListRoles,Success,0,0.0
+2026-12-24 23:49:22,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,EC2,DescribeSecurityGroups,Failure,0,0.0
+2026-12-24 23:49:25,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,IAM,GetAccountAuthorizationDetails,Failure,0,0.0
+2026-12-24 23:49:27,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,SecretsManager,ListSecrets,Failure,0,0.0
+2026-12-24 23:49:32,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,RDS,DescribeDBInstances,Failure,0,0.0
+2026-12-24 23:49:38,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,IAM,ListRoles,Success,0,0.0
+2026-12-24 23:49:41,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,KMS,ListKeys,Success,0,0.0
+2026-12-24 23:49:47,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,Lambda,ListFunctions,Success,0,0.0
+2026-12-24 23:49:48,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,S3,ListBuckets,Success,0,0.0
+2026-12-24 23:49:51,ravi.kumar,human,198.51.100.231,Singapore,Singapore,1.35,103.82,EC2,DescribeSecurityGroups,Failure,0,0.0
+2026-12-25 00:00:14,svc-monitoring,service,10.0.2.10,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,0,0.0
+2026-12-25 00:00:18,svc-deploy,service,10.0.1.10,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-25 00:00:28,svc-monitoring,service,10.0.2.10,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-25 00:00:34,svc-monitoring,service,10.0.2.10,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-25 00:03:01,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-25 00:03:13,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,0,0.0
+2026-12-25 00:34:38,asha.rao,human,100.64.0.157,Singapore,Singapore,1.35,103.82,IAM,ConsoleLogin,Success,0,0.0
+2026-12-25 00:50:55,lucas.weber,human,100.64.16.4,Singapore,Singapore,1.35,103.82,IAM,ConsoleLogin,Success,1,0.0
+2026-12-25 01:02:45,lucas.weber,human,100.64.16.4,Singapore,Singapore,1.35,103.82,S3,PutObject,Success,1,1.58
+2026-12-25 01:03:42,asha.rao,human,100.64.0.157,Singapore,Singapore,1.35,103.82,EC2,DescribeInstances,Success,0,0.0
+2026-12-25 01:04:23,lucas.weber,human,100.64.16.4,Singapore,Singapore,1.35,103.82,Lambda,UpdateFunctionCode,Success,1,0.0
+2026-12-25 01:07:21,asha.rao,human,100.64.0.157,Singapore,Singapore,1.35,103.82,EC2,DescribeInstances,Success,0,0.0
+2026-12-25 01:07:45,lucas.weber,human,100.64.16.4,Singapore,Singapore,1.35,103.82,CloudWatch,GetMetricData,Success,1,0.0
+2026-12-25 01:08:44,lucas.weber,human,100.64.16.4,Singapore,Singapore,1.35,103.82,IAM,AttachUserPolicy,Success,1,0.0
+2026-12-25 01:21:50,asha.rao,human,100.64.0.157,Singapore,Singapore,1.35,103.82,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-25 01:36:22,asha.rao,human,100.64.0.157,Singapore,Singapore,1.35,103.82,S3,PutObject,Failure,0,8.48
+2026-12-25 01:41:46,arjun.nair,human,100.64.3.3,Singapore,Singapore,1.35,103.82,IAM,ConsoleLogin,Success,0,0.0
+2026-12-25 01:58:13,arjun.nair,human,100.64.3.3,Singapore,Singapore,1.35,103.82,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-25 01:59:20,arjun.nair,human,100.64.3.3,Singapore,Singapore,1.35,103.82,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-25 02:12:20,arjun.nair,human,100.64.3.3,Singapore,Singapore,1.35,103.82,Lambda,ListFunctions,Success,0,0.0
+2026-12-25 02:36:44,asha.rao,human,100.64.0.157,Singapore,Singapore,1.35,103.82,S3,PutObject,Success,0,9.2
+2026-12-25 02:39:40,asha.rao,human,100.64.0.157,Singapore,Singapore,1.35,103.82,S3,ListBuckets,Success,0,0.0
+2026-12-25 02:53:31,asha.rao,human,100.64.0.157,Singapore,Singapore,1.35,103.82,S3,GetObject,Success,0,9.83
+2026-12-25 02:56:06,asha.rao,human,100.64.0.157,Singapore,Singapore,1.35,103.82,EC2,StopInstances,Success,0,0.0
+2026-12-25 03:00:59,svc-deploy,service,10.0.1.10,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,0,0.0
+2026-12-25 03:01:08,svc-deploy,service,10.0.1.10,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-25 03:01:16,svc-deploy,service,10.0.1.10,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,0,0.0
+2026-12-25 03:01:39,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-25 03:01:55,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-25 03:03:32,svc-monitoring,service,10.0.2.10,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,0,0.0
+2026-12-25 03:23:55,john.miller,human,100.64.10.55,India,Bengaluru,12.97,77.59,IAM,ConsoleLogin,Success,1,0.0
+2026-12-25 03:34:16,john.miller,human,100.64.10.55,India,Bengaluru,12.97,77.59,S3,GetObject,Success,1,2.03
+2026-12-25 03:44:44,john.miller,human,100.64.10.55,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,1,0.0
+2026-12-25 03:50:28,mia.taylor,human,100.64.21.128,India,Bengaluru,12.97,77.59,IAM,ConsoleLogin,Success,0,0.0
+2026-12-25 03:56:49,john.miller,human,100.64.10.55,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,1,0.0
+2026-12-25 04:00:44,sanjay.gupta,human,100.64.26.16,India,Bengaluru,12.97,77.59,IAM,ConsoleLogin,Success,1,0.0
+2026-12-25 04:04:12,mia.taylor,human,100.64.21.128,India,Bengaluru,12.97,77.59,S3,GetObject,Success,0,8.34
+2026-12-25 04:05:15,sanjay.gupta,human,100.64.26.16,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,1,0.0
+2026-12-25 04:09:48,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,IAM,ListUsers,Success,0,0.0
+2026-12-25 04:09:51,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,KMS,ListKeys,Failure,0,0.0
+2026-12-25 04:09:53,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,IAM,ListUsers,Success,0,0.0
+2026-12-25 04:09:56,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,IAM,GetAccountAuthorizationDetails,Success,0,0.0
+2026-12-25 04:10:02,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,S3,ListBuckets,Success,0,0.0
+2026-12-25 04:10:08,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,EC2,DescribeInstances,Success,0,0.0
+2026-12-25 04:10:09,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,IAM,ListUsers,Failure,0,0.0
+2026-12-25 04:10:16,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,KMS,ListKeys,Success,0,0.0
+2026-12-25 04:10:19,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,KMS,ListKeys,Success,0,0.0
+2026-12-25 04:10:22,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,IAM,GetAccountAuthorizationDetails,Failure,0,0.0
+2026-12-25 04:10:26,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,EC2,DescribeSecurityGroups,Failure,0,0.0
+2026-12-25 04:10:29,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,EC2,DescribeSecurityGroups,Success,0,0.0
+2026-12-25 04:10:33,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,IAM,GetAccountAuthorizationDetails,Success,0,0.0
+2026-12-25 04:10:40,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,IAM,ListRoles,Success,0,0.0
+2026-12-25 04:10:46,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,IAM,ListRoles,Failure,0,0.0
+2026-12-25 04:10:50,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,RDS,DescribeDBInstances,Failure,0,0.0
+2026-12-25 04:10:52,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,IAM,ListUsers,Success,0,0.0
+2026-12-25 04:10:53,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,Lambda,ListFunctions,Success,0,0.0
+2026-12-25 04:10:56,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,KMS,ListKeys,Success,0,0.0
+2026-12-25 04:11:00,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,S3,ListBuckets,Success,0,0.0
+2026-12-25 04:11:02,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,IAM,GetAccountAuthorizationDetails,Success,0,0.0
+2026-12-25 04:11:08,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,IAM,ListRoles,Failure,0,0.0
+2026-12-25 04:11:10,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,IAM,ListUsers,Failure,0,0.0
+2026-12-25 04:11:11,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,IAM,GetAccountAuthorizationDetails,Failure,0,0.0
+2026-12-25 04:11:13,john.miller,human,100.64.10.55,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,1,0.0
+2026-12-25 04:11:16,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,Lambda,ListFunctions,Failure,0,0.0
+2026-12-25 04:11:20,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,Lambda,ListFunctions,Success,0,0.0
+2026-12-25 04:11:23,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,Lambda,ListFunctions,Failure,0,0.0
+2026-12-25 04:11:28,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,Lambda,ListFunctions,Failure,0,0.0
+2026-12-25 04:11:29,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,IAM,GetAccountAuthorizationDetails,Failure,0,0.0
+2026-12-25 04:11:31,mia.taylor,human,100.64.21.128,India,Bengaluru,12.97,77.59,S3,GetObject,Success,0,4.16
+2026-12-25 04:11:34,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,IAM,ListUsers,Success,0,0.0
+2026-12-25 04:11:36,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-25 04:11:40,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,S3,ListBuckets,Success,0,0.0
+2026-12-25 04:11:44,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,KMS,ListKeys,Failure,0,0.0
+2026-12-25 04:11:50,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,KMS,ListKeys,Success,0,0.0
+2026-12-25 04:11:56,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,IAM,ListUsers,Success,0,0.0
+2026-12-25 04:11:57,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,SecretsManager,ListSecrets,Failure,0,0.0
+2026-12-25 04:11:58,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-25 04:12:01,lata.joshi,human,198.51.100.150,United States,New York,40.71,-74.01,RDS,DescribeDBInstances,Failure,0,0.0
+2026-12-25 04:12:03,john.miller,human,100.64.10.55,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,1,0.0
+2026-12-25 04:17:22,sanjay.gupta,human,100.64.26.16,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,1,0.0
+2026-12-25 04:20:54,neha.singh,human,100.64.2.76,India,Bengaluru,12.97,77.59,IAM,ConsoleLogin,Success,0,0.0
+2026-12-25 04:26:09,sanjay.gupta,human,100.64.26.16,India,Bengaluru,12.97,77.59,S3,ListBuckets,Success,1,0.0
+2026-12-25 04:26:14,john.miller,human,100.64.10.55,India,Bengaluru,12.97,77.59,S3,ListBuckets,Success,1,0.0
+2026-12-25 04:27:09,mia.taylor,human,100.64.21.128,India,Bengaluru,12.97,77.59,S3,ListBuckets,Success,0,0.0
+2026-12-25 04:28:12,sanjay.gupta,human,100.64.26.16,India,Bengaluru,12.97,77.59,Lambda,UpdateFunctionCode,Success,1,0.0
+2026-12-25 04:33:21,sanjay.gupta,human,100.64.26.16,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,1,0.0
+2026-12-25 04:33:53,neha.singh,human,100.64.2.76,India,Bengaluru,12.97,77.59,EC2,StopInstances,Success,0,0.0
+2026-12-25 04:38:06,sanjay.gupta,human,100.64.26.16,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,1,0.0
+2026-12-25 04:44:00,divya.menon,human,100.64.7.127,India,Bengaluru,12.97,77.59,IAM,ConsoleLogin,Success,1,0.0
+2026-12-25 04:47:57,mia.taylor,human,100.64.21.128,India,Bengaluru,12.97,77.59,S3,ListBuckets,Success,0,0.0
+2026-12-25 04:50:59,tom.evans,human,100.64.28.204,India,Bengaluru,12.97,77.59,IAM,ConsoleLogin,Success,1,0.0
+2026-12-25 04:52:42,zara.khan,human,100.64.23.24,India,Bengaluru,12.97,77.59,IAM,ConsoleLogin,Success,1,0.0
+2026-12-25 04:55:13,john.miller,human,100.64.10.55,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,1,0.0
+2026-12-25 04:57:09,sanjay.gupta,human,100.64.26.16,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,1,0.0
+2026-12-25 04:58:09,neha.singh,human,100.64.2.76,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-25 05:03:24,zara.khan,human,100.64.23.24,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,1,0.0
+2026-12-25 05:04:46,john.miller,human,100.64.10.55,India,Bengaluru,12.97,77.59,S3,PutObject,Success,1,2.32
+2026-12-25 05:11:10,zara.khan,human,100.64.23.24,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,1,0.0
+2026-12-25 05:13:40,zara.khan,human,100.64.23.24,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,1,0.0
+2026-12-25 05:14:00,john.miller,human,100.64.10.55,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,1,0.0
+2026-12-25 05:20:15,tom.evans,human,100.64.28.204,India,Bengaluru,12.97,77.59,S3,ListBuckets,Success,1,0.0
+2026-12-25 05:21:28,neha.singh,human,100.64.2.76,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,0,0.0
+2026-12-25 05:22:12,mia.taylor,human,100.64.21.128,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-25 05:25:28,neha.singh,human,100.64.2.76,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-25 05:32:46,tom.evans,human,100.64.28.204,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Failure,1,0.0
+2026-12-25 05:35:15,tom.evans,human,100.64.28.204,India,Bengaluru,12.97,77.59,S3,GetObject,Success,1,0.27
+2026-12-25 05:36:55,neha.singh,human,100.64.2.76,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-25 05:37:13,tom.evans,human,100.64.28.204,India,Bengaluru,12.97,77.59,EC2,StopInstances,Success,1,0.0
+2026-12-25 05:42:42,john.miller,human,100.64.10.55,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,1,0.0
+2026-12-25 05:44:16,divya.menon,human,100.64.7.127,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,1,0.0
+2026-12-25 05:46:41,tom.evans,human,100.64.28.204,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,1,0.0
+2026-12-25 05:55:02,liam.walker,human,100.64.12.10,India,Bengaluru,12.97,77.59,IAM,ConsoleLogin,Success,1,0.0
+2026-12-25 05:56:45,neha.singh,human,100.64.2.76,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,0,0.0
+2026-12-25 05:56:58,tom.evans,human,100.64.28.204,India,Bengaluru,12.97,77.59,Lambda,UpdateFunctionCode,Success,1,0.0
+2026-12-25 05:57:14,john.miller,human,100.64.10.55,India,Bengaluru,12.97,77.59,S3,GetObject,Success,1,0.39
+2026-12-25 06:00:59,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-25 06:01:13,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-25 06:03:08,svc-deploy,service,10.0.1.10,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-25 06:03:16,svc-deploy,service,10.0.1.10,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-25 06:04:12,svc-monitoring,service,10.0.2.10,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,0,0.0
+2026-12-25 06:04:28,svc-monitoring,service,10.0.2.10,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,0,0.0
+2026-12-25 06:04:41,svc-monitoring,service,10.0.2.10,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-25 06:06:55,divya.menon,human,100.64.7.127,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,1,0.0
+2026-12-25 06:10:38,liam.walker,human,100.64.12.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,1,0.1
+2026-12-25 06:11:15,liam.walker,human,100.64.12.10,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,1,0.0
+2026-12-25 06:12:57,zara.khan,human,100.64.23.24,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,1,0.0
+2026-12-25 06:13:36,neha.singh,human,100.64.2.76,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-25 06:15:10,neha.singh,human,100.64.2.76,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-25 06:15:34,divya.menon,human,100.64.7.127,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,1,0.0
+2026-12-25 06:24:52,kiran.das,human,100.64.4.199,India,Bengaluru,12.97,77.59,IAM,ConsoleLogin,Success,1,0.0
+2026-12-25 06:26:40,tom.evans,human,100.64.28.204,India,Bengaluru,12.97,77.59,EC2,StartInstances,Success,1,0.0
+2026-12-25 06:29:10,liam.walker,human,100.64.12.10,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,1,0.0
+2026-12-25 06:31:13,divya.menon,human,100.64.7.127,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,1,0.0
+2026-12-25 06:34:17,kiran.das,human,100.64.4.199,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,1,0.0
+2026-12-25 06:41:53,divya.menon,human,100.64.7.127,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,1,0.0
+2026-12-25 06:50:53,kiran.das,human,100.64.4.199,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,1,0.0
+2026-12-25 06:51:24,tom.evans,human,100.64.28.204,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,1,0.0
+2026-12-25 07:01:50,kiran.das,human,100.64.4.199,India,Bengaluru,12.97,77.59,S3,PutObject,Success,1,10.06
+2026-12-25 07:08:21,kiran.das,human,100.64.4.199,India,Bengaluru,12.97,77.59,S3,PutObject,Success,1,6.56
+2026-12-25 07:13:35,zara.khan,human,100.64.23.24,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,1,0.0
+2026-12-25 07:19:14,tom.evans,human,100.64.28.204,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,1,0.0
+2026-12-25 07:19:28,kiran.das,human,100.64.4.199,India,Bengaluru,12.97,77.59,S3,GetObject,Success,1,0.6
+2026-12-25 07:28:12,kiran.das,human,100.64.4.199,India,Bengaluru,12.97,77.59,EC2,DescribeInstances,Success,1,0.0
+2026-12-25 07:42:21,kiran.das,human,100.64.4.199,India,Bengaluru,12.97,77.59,Lambda,UpdateFunctionCode,Success,1,0.0
+2026-12-25 07:46:57,kiran.das,human,100.64.4.199,India,Bengaluru,12.97,77.59,EC2,StopInstances,Success,1,0.0
+2026-12-25 08:39:47,meera.iyer,human,100.64.5.77,Germany,Berlin,52.52,13.4,IAM,ConsoleLogin,Success,1,0.0
+2026-12-25 08:53:35,meera.iyer,human,100.64.5.77,Germany,Berlin,52.52,13.4,S3,ListBuckets,Success,1,0.0
+2026-12-25 09:00:50,svc-monitoring,service,10.0.2.10,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-25 09:00:55,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-25 09:01:02,svc-monitoring,service,10.0.2.10,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-25 09:03:46,svc-deploy,service,10.0.1.10,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-25 09:03:58,svc-deploy,service,10.0.1.10,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-25 09:57:02,anna.schmidt,human,198.51.100.211,United Kingdom,London,51.51,-0.13,CloudTrail,StopLogging,Failure,0,0.0
+2026-12-25 09:57:18,anna.schmidt,human,198.51.100.211,United Kingdom,London,51.51,-0.13,IAM,CreateAccessKey,Success,0,0.0
+2026-12-25 09:58:30,anna.schmidt,human,198.51.100.211,United Kingdom,London,51.51,-0.13,IAM,CreateAccessKey,Failure,0,0.0
+2026-12-25 09:58:37,anna.schmidt,human,198.51.100.211,United Kingdom,London,51.51,-0.13,IAM,CreateLoginProfile,Failure,0,0.0
+2026-12-25 10:00:00,anna.schmidt,human,198.51.100.211,United Kingdom,London,51.51,-0.13,IAM,CreateAccessKey,Failure,0,0.0
+2026-12-25 10:01:23,anna.schmidt,human,198.51.100.211,United Kingdom,London,51.51,-0.13,IAM,AttachUserPolicy,Success,0,0.0
+2026-12-25 10:02:05,anna.schmidt,human,198.51.100.211,United Kingdom,London,51.51,-0.13,IAM,UpdateAssumeRolePolicy,Failure,0,0.0
+2026-12-25 10:11:57,noah.davis,human,100.64.14.158,Germany,Berlin,52.52,13.4,IAM,ConsoleLogin,Success,1,0.0
+2026-12-25 10:26:23,meera.iyer,human,100.64.5.77,Germany,Berlin,52.52,13.4,S3,GetObject,Success,1,1.12
+2026-12-25 10:28:49,meera.iyer,human,100.64.5.77,Germany,Berlin,52.52,13.4,S3,ListBuckets,Success,1,0.0
+2026-12-25 10:32:12,wei.tan,human,100.64.18.93,United Kingdom,London,51.51,-0.13,IAM,ConsoleLogin,Success,1,0.0
+2026-12-25 10:33:54,vikram.shah,human,100.64.6.65,United Kingdom,London,51.51,-0.13,IAM,ConsoleLogin,Failure,1,0.0
+2026-12-25 10:34:48,vikram.shah,human,100.64.6.65,United Kingdom,London,51.51,-0.13,IAM,ConsoleLogin,Success,1,0.0
+2026-12-25 10:37:47,meera.iyer,human,100.64.5.77,Germany,Berlin,52.52,13.4,EC2,StartInstances,Success,1,0.0
+2026-12-25 10:38:05,meera.iyer,human,100.64.5.77,Germany,Berlin,52.52,13.4,Lambda,ListFunctions,Success,1,0.0
+2026-12-25 10:40:59,ethan.moore,human,100.64.22.160,United Kingdom,London,51.51,-0.13,IAM,ConsoleLogin,Success,0,0.0
+2026-12-25 10:42:17,ethan.moore,human,100.64.22.160,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,0.44
+2026-12-25 10:42:38,ethan.moore,human,100.64.22.160,United Kingdom,London,51.51,-0.13,EC2,DescribeInstances,Success,0,0.0
+2026-12-25 10:44:14,ethan.moore,human,100.64.22.160,United Kingdom,London,51.51,-0.13,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-25 10:45:24,ethan.moore,human,100.64.22.160,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,92.86
+2026-12-25 10:47:31,ethan.moore,human,100.64.22.160,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,152.47
+2026-12-25 10:49:39,ethan.moore,human,100.64.22.160,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,198.03
+2026-12-25 10:52:29,ethan.moore,human,100.64.22.160,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,58.73
+2026-12-25 10:54:30,ethan.moore,human,100.64.22.160,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,101.2
+2026-12-25 10:55:28,oscar.hughes,human,100.64.24.127,United Kingdom,London,51.51,-0.13,IAM,ConsoleLogin,Success,0,0.0
+2026-12-25 10:59:48,vikram.shah,human,100.64.6.65,United Kingdom,London,51.51,-0.13,RDS,DescribeDBInstances,Success,1,0.0
+2026-12-25 11:03:29,noah.davis,human,100.64.14.158,Germany,Berlin,52.52,13.4,EC2,DescribeInstances,Success,1,0.0
+2026-12-25 11:05:03,wei.tan,human,100.64.18.93,United Kingdom,London,51.51,-0.13,S3,PutObject,Success,1,8.04
+2026-12-25 11:05:38,vikram.shah,human,100.64.6.65,United Kingdom,London,51.51,-0.13,Lambda,ListFunctions,Success,1,0.0
+2026-12-25 11:17:07,oscar.hughes,human,100.64.24.127,United Kingdom,London,51.51,-0.13,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-25 11:23:48,noah.davis,human,100.64.14.158,Germany,Berlin,52.52,13.4,S3,ListBuckets,Success,1,0.0
+2026-12-25 11:26:03,noah.davis,human,100.64.14.158,Germany,Berlin,52.52,13.4,Lambda,UpdateFunctionCode,Success,1,0.0
+2026-12-25 11:27:21,oscar.hughes,human,100.64.24.127,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,0,11.44
+2026-12-25 11:30:18,noah.davis,human,100.64.14.158,Germany,Berlin,52.52,13.4,EC2,DescribeInstances,Success,1,0.0
+2026-12-25 11:31:59,wei.tan,human,100.64.18.93,United Kingdom,London,51.51,-0.13,S3,GetObject,Success,1,1.25
+2026-12-25 11:33:55,wei.tan,human,100.64.18.93,United Kingdom,London,51.51,-0.13,Lambda,ListFunctions,Success,1,0.0
+2026-12-25 11:37:57,wei.tan,human,100.64.18.93,United Kingdom,London,51.51,-0.13,EC2,StartInstances,Success,1,0.0
+2026-12-25 11:53:19,vikram.shah,human,100.64.6.65,United Kingdom,London,51.51,-0.13,EC2,StartInstances,Success,1,0.0
+2026-12-25 11:53:45,noah.davis,human,100.64.14.158,Germany,Berlin,52.52,13.4,S3,PutObject,Success,1,16.07
+2026-12-25 12:00:16,oscar.hughes,human,100.64.24.127,United Kingdom,London,51.51,-0.13,EC2,StopInstances,Success,0,0.0
+2026-12-25 12:00:22,svc-monitoring,service,10.0.2.10,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-25 12:00:39,svc-monitoring,service,10.0.2.10,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-25 12:03:21,svc-deploy,service,10.0.1.10,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-25 12:03:29,svc-deploy,service,10.0.1.10,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-25 12:04:43,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-25 12:04:48,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-25 12:04:53,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-25 12:09:32,oscar.hughes,human,100.64.24.127,United Kingdom,London,51.51,-0.13,EC2,StartInstances,Success,0,0.0
+2026-12-25 12:18:48,noah.davis,human,100.64.14.158,Germany,Berlin,52.52,13.4,Lambda,UpdateFunctionCode,Success,1,0.0
+2026-12-25 12:24:51,wei.tan,human,100.64.18.93,United Kingdom,London,51.51,-0.13,Lambda,ListFunctions,Success,1,0.0
+2026-12-25 12:28:22,oscar.hughes,human,100.64.24.127,United Kingdom,London,51.51,-0.13,EC2,StartInstances,Success,0,0.0
+2026-12-25 12:33:05,noah.davis,human,100.64.14.158,Germany,Berlin,52.52,13.4,Lambda,ListFunctions,Success,1,0.0
+2026-12-25 12:38:48,wei.tan,human,100.64.18.93,United Kingdom,London,51.51,-0.13,EC2,StopInstances,Success,1,0.0
+2026-12-25 12:39:26,oscar.hughes,human,100.64.24.127,United Kingdom,London,51.51,-0.13,EC2,StopInstances,Success,0,0.0
+2026-12-25 12:39:56,oscar.hughes,human,100.64.24.127,United Kingdom,London,51.51,-0.13,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-25 12:48:04,priya.verma,human,192.0.2.14,United States,New York,40.71,-74.01,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-25 12:48:17,vikram.shah,human,100.64.6.65,United Kingdom,London,51.51,-0.13,Lambda,ListFunctions,Success,1,0.0
+2026-12-25 12:49:46,priya.verma,human,192.0.2.14,United States,New York,40.71,-74.01,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-25 12:49:49,wei.tan,human,100.64.18.93,United Kingdom,London,51.51,-0.13,CloudWatch,GetMetricData,Success,1,0.0
+2026-12-25 12:52:29,priya.verma,human,192.0.2.14,United States,New York,40.71,-74.01,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-25 12:53:21,wei.tan,human,100.64.18.93,United Kingdom,London,51.51,-0.13,Lambda,ListFunctions,Failure,1,0.0
+2026-12-25 12:55:19,priya.verma,human,192.0.2.14,United States,New York,40.71,-74.01,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-25 12:56:53,priya.verma,human,192.0.2.14,United States,New York,40.71,-74.01,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-25 12:59:36,priya.verma,human,192.0.2.14,United States,New York,40.71,-74.01,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-25 13:00:32,vikram.shah,human,100.64.6.65,United Kingdom,London,51.51,-0.13,RDS,DescribeDBInstances,Success,1,0.0
+2026-12-25 13:00:54,priya.verma,human,192.0.2.14,United States,New York,40.71,-74.01,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-25 13:02:20,priya.verma,human,192.0.2.14,United States,New York,40.71,-74.01,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-25 13:03:22,wei.tan,human,100.64.18.93,United Kingdom,London,51.51,-0.13,RDS,DescribeDBInstances,Success,1,0.0
+2026-12-25 13:03:27,priya.verma,human,192.0.2.14,United States,New York,40.71,-74.01,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-25 13:05:42,priya.verma,human,192.0.2.14,United States,New York,40.71,-74.01,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-25 13:05:44,wei.tan,human,100.64.18.93,United Kingdom,London,51.51,-0.13,EC2,DescribeInstances,Success,1,0.0
+2026-12-25 13:06:28,oscar.hughes,human,100.64.24.127,United Kingdom,London,51.51,-0.13,Lambda,ListFunctions,Success,0,0.0
+2026-12-25 13:06:50,priya.verma,human,192.0.2.14,United States,New York,40.71,-74.01,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-25 13:08:51,priya.verma,human,192.0.2.14,United States,New York,40.71,-74.01,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-25 13:10:39,priya.verma,human,192.0.2.14,United States,New York,40.71,-74.01,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-25 13:12:00,wei.tan,human,100.64.18.93,United Kingdom,London,51.51,-0.13,S3,ListBuckets,Success,1,0.0
+2026-12-25 13:12:13,priya.verma,human,192.0.2.14,United States,New York,40.71,-74.01,IAM,ConsoleLogin,Failure,0,0.0
+2026-12-25 14:14:34,lata.joshi,human,100.64.27.82,United States,New York,40.71,-74.01,IAM,ConsoleLogin,Success,1,0.0
+2026-12-25 14:30:42,lata.joshi,human,100.64.27.82,United States,New York,40.71,-74.01,EC2,DescribeInstances,Success,1,0.0
+2026-12-25 15:01:15,svc-monitoring,service,10.0.2.10,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-25 15:02:28,svc-deploy,service,10.0.1.10,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-25 15:02:45,svc-deploy,service,10.0.1.10,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-25 15:04:54,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-25 15:04:57,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-25 15:05:41,lata.joshi,human,100.64.27.82,United States,New York,40.71,-74.01,Lambda,UpdateFunctionCode,Success,1,0.0
+2026-12-25 15:08:21,priya.verma,human,100.64.25.91,United States,New York,40.71,-74.01,IAM,ConsoleLogin,Success,1,0.0
+2026-12-25 15:17:02,grace.lim,human,100.64.19.207,United States,New York,40.71,-74.01,IAM,ConsoleLogin,Success,1,0.0
+2026-12-25 15:19:24,priya.verma,human,100.64.25.91,United States,New York,40.71,-74.01,RDS,DescribeDBInstances,Success,1,0.0
+2026-12-25 15:20:18,priya.verma,human,100.64.25.91,United States,New York,40.71,-74.01,CloudWatch,GetMetricData,Success,1,0.0
+2026-12-25 15:20:40,grace.lim,human,100.64.19.207,United States,New York,40.71,-74.01,RDS,DescribeDBInstances,Success,1,0.0
+2026-12-25 15:35:51,priya.verma,human,100.64.25.91,United States,New York,40.71,-74.01,EC2,StartInstances,Success,1,0.0
+2026-12-25 15:36:17,priya.verma,human,100.64.25.91,United States,New York,40.71,-74.01,EC2,DescribeInstances,Success,1,0.0
+2026-12-25 15:39:30,rahul.jain,human,100.64.8.248,United States,New York,40.71,-74.01,IAM,ConsoleLogin,Success,0,0.0
+2026-12-25 15:44:23,grace.lim,human,100.64.19.207,United States,New York,40.71,-74.01,EC2,StartInstances,Success,1,0.0
+2026-12-25 15:44:40,lata.joshi,human,100.64.27.82,United States,New York,40.71,-74.01,S3,ListBuckets,Success,1,0.0
+2026-12-25 15:46:59,lata.joshi,human,100.64.27.82,United States,New York,40.71,-74.01,CloudWatch,GetMetricData,Success,1,0.0
+2026-12-25 15:48:20,grace.lim,human,100.64.19.207,United States,New York,40.71,-74.01,S3,GetObject,Success,1,4.94
+2026-12-25 15:52:58,priya.verma,human,100.64.25.91,United States,New York,40.71,-74.01,EC2,DescribeInstances,Success,1,0.0
+2026-12-25 16:03:00,priya.verma,human,100.64.25.91,United States,New York,40.71,-74.01,EC2,StartInstances,Success,1,0.0
+2026-12-25 16:09:38,grace.lim,human,100.64.19.207,United States,New York,40.71,-74.01,S3,GetObject,Success,1,25.74
+2026-12-25 16:11:04,grace.lim,human,100.64.19.207,United States,New York,40.71,-74.01,EC2,DescribeInstances,Success,1,0.0
+2026-12-25 16:12:28,grace.lim,human,100.64.19.207,United States,New York,40.71,-74.01,S3,PutObject,Success,1,6.99
+2026-12-25 16:12:44,rahul.jain,human,100.64.8.248,United States,New York,40.71,-74.01,S3,PutObject,Success,0,4.13
+2026-12-25 16:21:37,rahul.jain,human,100.64.8.248,United States,New York,40.71,-74.01,S3,PutObject,Success,0,6.05
+2026-12-25 16:36:28,priya.verma,human,100.64.25.91,United States,New York,40.71,-74.01,Lambda,ListFunctions,Success,1,0.0
+2026-12-25 16:42:18,priya.verma,human,100.64.25.91,United States,New York,40.71,-74.01,CloudWatch,GetMetricData,Success,1,0.0
+2026-12-25 16:57:41,rahul.jain,human,100.64.8.248,United States,New York,40.71,-74.01,S3,GetObject,Success,0,2.61
+2026-12-25 17:00:04,grace.lim,human,100.64.19.207,United States,New York,40.71,-74.01,CloudWatch,GetMetricData,Success,1,0.0
+2026-12-25 17:13:28,rahul.jain,human,100.64.8.248,United States,New York,40.71,-74.01,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-25 17:26:17,rahul.jain,human,100.64.8.248,United States,New York,40.71,-74.01,EC2,DescribeInstances,Success,0,0.0
+2026-12-25 17:34:11,priya.verma,human,100.64.25.91,United States,New York,40.71,-74.01,EC2,StopInstances,Success,1,0.0
+2026-12-25 17:35:03,rahul.jain,human,100.64.8.248,United States,New York,40.71,-74.01,S3,ListBuckets,Success,0,0.0
+2026-12-25 17:41:53,priya.verma,human,100.64.25.91,United States,New York,40.71,-74.01,S3,PutObject,Success,1,1.8
+2026-12-25 17:50:54,priya.verma,human,100.64.25.91,United States,New York,40.71,-74.01,EC2,DescribeInstances,Success,1,0.0
+2026-12-25 18:01:32,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-25 18:01:43,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-25 18:02:08,svc-deploy,service,10.0.1.10,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-25 18:02:10,svc-deploy,service,10.0.1.10,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-25 18:02:20,svc-deploy,service,10.0.1.10,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-25 18:04:23,svc-monitoring,service,10.0.2.10,India,Bengaluru,12.97,77.59,RDS,DescribeDBInstances,Success,0,0.0
+2026-12-25 18:05:12,rahul.jain,human,100.64.8.248,United States,New York,40.71,-74.01,EC2,DescribeInstances,Success,0,0.0
+2026-12-25 18:25:49,rahul.jain,human,100.64.8.248,United States,New York,40.71,-74.01,S3,ListBuckets,Success,0,0.0
+2026-12-25 18:31:16,rahul.jain,human,100.64.8.248,United States,New York,40.71,-74.01,Lambda,ListFunctions,Success,0,0.0
+2026-12-25 18:48:43,rahul.jain,human,100.64.8.248,United States,New York,40.71,-74.01,Lambda,UpdateFunctionCode,Success,0,0.0
+2026-12-25 19:02:36,rahul.jain,human,100.64.8.248,United States,New York,40.71,-74.01,S3,GetObject,Success,0,46.18
+2026-12-25 20:12:44,svc-backup,service,10.0.0.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,0,391.24
+2026-12-25 20:13:01,svc-backup,service,10.0.0.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,0,493.22
+2026-12-25 20:13:58,svc-backup,service,10.0.0.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,0,249.32
+2026-12-25 20:14:31,svc-backup,service,10.0.0.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,0,263.86
+2026-12-25 20:15:06,svc-backup,service,10.0.0.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,0,207.42
+2026-12-25 20:15:24,svc-backup,service,10.0.0.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,0,475.76
+2026-12-25 20:16:07,svc-backup,service,10.0.0.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,0,494.35
+2026-12-25 20:16:52,svc-backup,service,10.0.0.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,0,229.9
+2026-12-25 20:17:42,svc-backup,service,10.0.0.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,0,197.33
+2026-12-25 20:18:42,svc-backup,service,10.0.0.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,0,253.69
+2026-12-25 20:19:13,svc-backup,service,10.0.0.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,0,376.57
+2026-12-25 20:19:38,svc-backup,service,10.0.0.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,0,277.9
+2026-12-25 20:20:06,svc-backup,service,10.0.0.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,0,109.51
+2026-12-25 20:20:45,svc-backup,service,10.0.0.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,0,330.27
+2026-12-25 20:21:13,svc-backup,service,10.0.0.10,India,Bengaluru,12.97,77.59,S3,GetObject,Success,0,248.35
+2026-12-25 21:03:47,svc-monitoring,service,10.0.2.10,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
+2026-12-25 21:03:48,svc-etl,service,10.0.3.10,India,Bengaluru,12.97,77.59,CloudWatch,GetMetricData,Success,0,0.0
+2026-12-25 21:04:41,svc-deploy,service,10.0.1.10,India,Bengaluru,12.97,77.59,Lambda,ListFunctions,Success,0,0.0
